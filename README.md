@@ -72,8 +72,8 @@ const vincent: Venatum = {
 <!-- 
   [![GitHub Streak](https://streak-stats.demolab.com?user=Venatum&theme=tokyonight)](https://git.io/streak-stats)
 -->
-  <a href="https://github.com/anuraghazra/github-readme-stats"><img alt="Venatum's Github Stats" src="https://denvercoder1-github-readme-stats.vercel.app/api/?username=Venatum&show_icons=true&include_all_commits=true&count_private=true&theme=tokyonight&hide_border=true&bg_color=1F222E&title_color=0FAABD&icon_color=0FAABD" height="192px"/></a>
-  <a href="https://github.com/anuraghazra/github-readme-stats"><img alt="Venatum's Top Languages" src="https://denvercoder1-github-readme-stats.vercel.app/api/top-langs/?username=Venatum&langs_count=8&layout=compact&theme=tokyonight&hide_border=true&bg_color=1F222E&title_color=0FAABD&icon_color=0FAABD&hide=Jupyter%20Notebook,Roff" height="192px"/></a>
+  <a href="https://github.com/anuraghazra/github-readme-stats"><img alt="Venatum's Github Stats" src="https://github-readme-stats-denvercoder1.vercel.app/api/?username=Venatum&show_icons=true&include_all_commits=true&count_private=true&theme=tokyonight&hide_border=true&bg_color=1F222E&title_color=0FAABD&icon_color=0FAABD" height="192px"/></a>
+  <a href="https://github.com/anuraghazra/github-readme-stats"><img alt="Venatum's Top Languages" src="https://github-readme-stats-denvercoder1.vercel.app/api/top-langs/?username=Venatum&langs_count=8&layout=compact&theme=tokyonight&hide_border=true&bg_color=1F222E&title_color=0FAABD&icon_color=0FAABD&hide=Jupyter%20Notebook,Roff" height="192px"/></a>
   <br/>
 </div>
 
